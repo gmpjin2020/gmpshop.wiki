@@ -1,1 +1,2 @@
-welclme to gmp free market shop
+welcome to gmp free market shop !
+we are name gmp inc.
